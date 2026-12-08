@@ -51,7 +51,7 @@ export function HeroSlideshow({ registrationOpen }: { registrationOpen: boolean 
         <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-gold/40 bg-navy/60 px-4 py-2 backdrop-blur">
           <span className={cn('size-2 rounded-full', registrationOpen ? 'animate-pulse bg-gold' : 'bg-white/60')} />
           <span className="text-xs font-semibold tracking-wide text-gold">
-            {registrationOpen ? 'Pendaftaran Dibuka' : 'Pemilihan 2026 · Tahap Karantina'}
+            {registrationOpen ? 'Pendaftaran Dibuka' : 'Pemilihan 2026 · Grand Final Selesai'}
           </span>
         </div>
         <h1 className="max-w-3xl font-serif text-5xl font-semibold leading-[1.05] text-white sm:text-6xl lg:text-7xl">
